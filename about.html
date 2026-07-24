@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Kami - NadaKini</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* CSS tambahan khusus tata letak Profil Pendiri */
+        .about-card {
+            background: #1e1e1e;
+            padding: 2.5rem;
+            border-radius: 12px;
+            margin-top: 1.5rem;
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .profile-img-container {
+            flex-shrink: 0;
+            width: 220px;
+            height: 220px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 4px solid #1db954;
+            box-shadow: 0 4px 15px rgba(29, 185, 84, 0.3);
+            margin: 0 auto;
+        }
+
+        .profile-img-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .about-text {
+            flex: 1;
+            min-width: 280px;
+        }
+
+        .about-text h3 {
+            color: #1db954;
+            font-size: 1.8rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .about-text .role {
+            color: #888;
+            font-weight: 600;
+            margin-bottom: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+        }
+
+        .about-text p {
+            margin-bottom: 1rem;
+            color: #ddd;
+            line-height: 1.7;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">🎵 NadaKini</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="genre.html">Genre</a></li>
+                <li><a href="about.html">Tentang Kami</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>Tentang Kami</h2>
+
+        <div class="about-card">
+            <!-- Space Foto Pendiri -->
+            <div class="profile-img-container">
+                <!-- Ganti link/nama file di bawah ini dengan foto kamu (contoh: foto-riadi.jpg) -->
+                <img src="riadi.jpeg" alt="Foto Muhammad Riadi">
+            </div>
+
+            <!-- Informasi Pendiri & Website -->
+            <div class="about-text">
+                <h3>Muhammad Riadi</h3>
+                <p class="role">Pendiri & Pengembang NadaKini</p>
+                
+                <p>Selamat datang di <strong>NadaKini</strong>! Website ini didirikan oleh <strong>Muhammad Riadi</strong> sebagai wujud kecintaan terhadap dunia musik dan media informasi digital.</p>
+                
+                <p><strong>NadaKini</strong> hadir sebagai portal berita musik independen yang menyajikan kabar terkini, ulasan genre, dan perkembangan industri musik lokal maupun internasional secara responsif dan mudah diakses.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 NadaKini. Muhammad Riadi.</p>
+    </footer>
+
+</body>
+</html>
